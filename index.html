@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>KidMERN — A Fun Roadmap to MERN for Kids</title>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
+  <!-- Styles -->
+  <link rel="stylesheet" href="style.css" />
+  <meta name="theme-color" content="#4FC3F7">
+</head>
+<body>
+  <!-- Decorative background blobs -->
+  <div class="blob blob-1" aria-hidden="true"></div>
+  <div class="blob blob-2" aria-hidden="true"></div>
+
+  <!-- Header / Nav -->
+  <header class="site-header">
+    <nav class="nav container" aria-label="Primary">
+      <a class="brand" href="#home" aria-label="KidMERN Home">
+        <span class="brand-emoji">🚀</span> KidMERN
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Toggle navigation">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+
+      <ul id="nav-links" class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#roadmap">Roadmap</a></li>
+        <li><a href="#examples">Examples</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <main id="home" class="hero container">
+    <div class="hero-content">
+      <h1>A Fun Journey from <span class="highlight">HTML</span> to <span class="highlight">MERN</span> 🎉</h1>
+      <p class="subtitle">
+        A playful, structured roadmap that helps parents guide their child to build real web apps with MongoDB, Express, React, and Node.js.
+      </p>
+      <div class="cta-group">
+        <a class="btn btn-primary" href="#roadmap">See the Roadmap</a>
+        <a class="btn btn-ghost" href="#examples">View Examples</a>
+      </div>
+    </div>
+    <div class="hero-illustration" aria-hidden="true">
+      <!-- Cute laptop + rocket illustration using pure HTML/CSS shapes -->
+      <div class="laptop">
+        <div class="screen"><span>👩‍💻</span></div>
+        <div class="base"></div>
+      </div>
+      <div class="rocket">
+        <div class="rocket-body">🚀</div>
+        <div class="flame"></div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Roadmap Timeline -->
+  <section id="roadmap" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Learning Roadmap</h2>
+      <p class="section-subtitle">High-level milestones that keep kids curious and confident.</p>
+
+      <div class="timeline">
+        <!-- Step 1 -->
+        <article class="timeline-item">
+          <div class="dot" aria-hidden="true"></div>
+          <div class="card">
+            <div class="icon">📄</div>
+            <h3>Step 1 — Learn HTML</h3>
+            <p>Build the skeleton of web pages: headings, lists, images, links, forms.</p>
+            <ul class="pill-list">
+              <li>Tags & structure</li>
+              <li>Semantic HTML</li>
+              <li>Accessibility basics</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Step 2 -->
+        <article class="timeline-item">
+          <div class="dot" aria-hidden="true"></div>
+          <div class="card">
+            <div class="icon">🎨</div>
+            <h3>Step 2 — Learn CSS</h3>
+            <p>Make it colorful and responsive with layouts, animations, and variables.</p>
+            <ul class="pill-list">
+              <li>Flexbox & Grid</li>
+              <li>Responsive design</li>
+              <li>Fun animations</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Step 3 -->
+        <article class="timeline-item">
+          <div class="dot" aria-hidden="true"></div>
+          <div class="card">
+            <div class="icon">⚡</div>
+            <h3>Step 3 — Learn JavaScript</h3>
+            <p>Bring pages to life with logic, events, and simple games & widgets.</p>
+            <ul class="pill-list">
+              <li>Variables & loops</li>
+              <li>DOM & events</li>
+              <li>APIs & fetch</li>
+            </ul>
+          </div>
+        </article>
+
+        <!-- Step 4 -->
+        <article class="timeline-item">
+          <div class="dot" aria-hidden="true"></div>
+          <div class="card">
+            <div class="icon">🚀</div>
+            <h3>Step 4 — Learn MERN</h3>
+            <p>Build full-stack apps with MongoDB, Express, React, and Node.js.</p>
+            <ul class="pill-list">
+              <li>React components</li>
+              <li>REST APIs</li>
+              <li>MongoDB data</li>
+            </ul>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Examples -->
+  <section id="examples" class="section">
+    <div class="container">
+      <h2 class="section-title">Project Examples</h2>
+      <p class="section-subtitle">These sample projects show progress from basics to full apps.</p>
+
+      <div class="cards">
+        <article class="project-card">
+          <div class="badge">Beginner</div>
+          <div class="project-icon">👧</div>
+          <h3>Giffy App</h3>
+          <p>This app is a GIF management board where you can explore, categorize, and view trending GIFs with likes and ratings.
+It uses TaffyDB with local storage to keep your GIFs persistent across sessions.</p>
+          <a class="btn btn-pill" href="https://shikha246.github.io/GiffyApp2025/" target="_blank" rel="noopener">View Project</a>
+        </article>
+
+        <article class="project-card">
+          <div class="badge badge-green">Beginner → JS</div>
+          <div class="project-icon">✅</div>
+          <h3>Daily Desk App</h3>
+          <p>DailyDesk is a web app to organize your weekly tasks, allowing you to add, view, and delete activities for each day. It uses local storage to save your schedule, so your plans stay persistent across sessions.</p>
+          <a class="btn btn-pill" href="https://shikha246.github.io/DailyDesk2025/" target="_blank" rel="noopener">View Project</a>
+        </article>
+
+        <article class="project-card">
+          <div class="badge badge-orange">Intermediate</div>
+          <div class="project-icon">✍️</div>
+          <h3>Blog Website</h3>
+          <p>A clean blog UI presents posts in a simple, readable layout with neat spacing and responsive design.
+A “Get in Touch” form lets visitors easily contact you, with styled fields and functional email integration</p>
+          <a class="btn btn-pill" href="https://shikha246.github.io/Adventure_Blog2025/" target="_blank" rel="noopener">View Project</a>
+        </article>
+
+        <article class="project-card">
+          <div class="badge badge-pink">MERN</div>
+          <div class="project-icon">🛒</div>
+          <h3>E-commerce Store</h3>
+          <p>Products, cart, and checkout — a great capstone MERN app!</p>
+          <a class="btn btn-pill" href="https://shikha246.github.io/E-commerce2025/" target="_blank" rel="noopener">View Project</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <!-- <section id="contact" class="section section-alt">
+    <div class="container">
+      <h2 class="section-title">Contact</h2>
+      <p class="section-subtitle">Have questions? Send a message and we’ll reply soon.</p>
+
+      <form id="contactForm" class="contact-form" novalidate>
+        <div class="field">
+          <label for="name">Your Name</label>
+          <input id="name" name="name" type="text" required placeholder="Jane Doe" />
+          <small class="error" aria-live="polite"></small>
+        </div>
+
+        <div class="field">
+          <label for="email">Your Email</label>
+          <input id="email" name="email" type="email" required placeholder="jane@email.com" />
+          <small class="error" aria-live="polite"></small>
+        </div>
+
+        <div class="field">
+          <label for="message">Your Message</label>
+          <textarea id="message" name="message" required placeholder="Tell us about your child’s goals..."></textarea>
+          <small class="error" aria-live="polite"></small>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-lg">Send Message ✉️</button>
+        <p class="form-note">We respect your privacy. No spam, ever.</p>
+      </form>
+    </div>
+  </section> -->
+<section id="contact">
+  <div class="form-container">
+  <iframe src="https://docs.google.com/forms/d/e/1FAIpQLSdQXIFjLHWgusQdcWENaj7RkH73ul2SadVDngz4qwcdkB5JTQ/viewform?embedded=true" width="640" height="875" frameborder="0" marginheight="0" marginwidth="0">Loading…</iframe>
+    </div>
+</section>
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> KidMERN. Made with 💙 for curious kids.</p>
+      <a class="tiny-link" href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
